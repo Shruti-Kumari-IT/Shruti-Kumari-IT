@@ -1,34 +1,68 @@
-# 💫 Hi 👋, I'm Shruti Kumari
-**B.Tech IT Student || Aspiring Software Engineer || Tech Enthusiast from India 🇮🇳**
+<h1 align="center">💫 Hi 👋, I'm Shruti Kumari</h1>
 
-- 🔭 **I’m currently working on:** Fix- Delivery
-- 🌱 **I’m currently learning:** DSA in Java , SQL
+<p align="center">
+  <a href="https://github.com/Shruti-Kumari-IT">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;Java+%7C+DSA+%7C+Web+Development;Building+real-world+solutions+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <b>B.Tech IT Student || Aspiring Software Engineer || Tech Enthusiast from India 🇮🇳</b>
+</p>
+
+---
+
+- 🔭 **I’m currently working on:** AI-Based Attendance & Engagement Tracker
+- 🌱 **I’m currently learning:** DSA, Full-Stack Web Development
 - 🎓 **Education:** B.Tech in Information Technology (2023 – 2027) · CGPA 8.39/10
-- 💬 **Ask me about:** Java, DSA, SQL, HTML, CSS
+- 💬 **Ask me about:** Java, DSA, SQL, HTML/CSS/JavaScript
 - 📫 **How to reach me:** shrutipanjiyar8@gmail.com
 - ⚡ **Fun fact:** I enjoy solving real-world problems using technology
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shruti-kumari-it) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shrutipanjiyar8@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Shruti-Kumari-IT)
-
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shruti-kumari-it) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shrutipanjiyar8@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Shruti-Kumari-IT) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/Shruti_Kumari_IT/)
 
 # 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-# 🚀 Featured Project:
-**[Portfolio Website](https://github.com/Shruti-Kumari-IT/Portfolio)** — A responsive dark-mode personal portfolio built with HTML, CSS & JavaScript, featuring an animated particle background, typing animation, glassmorphism cards, and smooth scroll effects.
+# 🚀 Featured Projects:
+
+**🛠️ [Fix-Delivery](https://github.com/Shruti-Kumari-IT/Fix-Delivery)** — A full-stack bug-repair platform (**FastAPI, React, Docker**) that finds bugs, reproduces them in isolated Docker sandboxes, and locates them with a custom fault-localization algorithm (**92% top-3 accuracy on 50 seeded bugs**). It delivers only test-verified fixes, with encrypted storage, Google sign-in, and Razorpay payment integration.
+
+**🌐 [Portfolio Website](https://github.com/Shruti-Kumari-IT/Portfolio)** — A responsive dark-mode personal portfolio built with HTML, CSS & JavaScript, featuring an animated particle background, typing animation, glassmorphism cards, and smooth scroll effects.
+
+# 🧩 LeetCode Stats:
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/Shruti_Kumari_IT?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
+</p>
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shruti-Kumari-IT&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Shruti-Kumari-IT&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shruti-Kumari-IT&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Shruti-Kumari-IT&theme=tokyonight&show_icons=true&hide_border=false&include_all_commits=true&count_private=false" alt="stats" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=Shruti-Kumari-IT&theme=tokyonight&hide_border=false" alt="streak" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shruti-Kumari-IT&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="top langs" />
+</p>
+
+## 🏆 GitHub Trophies
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Shruti-Kumari-IT&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4&row=1" alt="trophies" />
+</p>
+
+## 📈 Contribution Graph
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shruti-Kumari-IT&theme=tokyo-night&hide_border=false&area=true" alt="activity graph" />
+</p>
+
+<!-- Real contribution snake — generated by the GitHub Action in .github/workflows/snake.yml -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shruti-Kumari-IT/Shruti-Kumari-IT/output/github-snake-dark.svg" alt="Snake animation" />
+</p>
 
 ### 💡 My Philosophy
 > "I believe in building real-world solutions and improving step by step every day."
 ---
-[![](https://komarev.com/ghpvc/?username=Shruti-Kumari-IT&icon=0&color=0077B5)](https://github.com/Shruti-Kumari-IT)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Shruti-Kumari-IT&icon=0&color=0077B5&style=flat&label=Profile+Views" alt="profile views" />
+</p>
