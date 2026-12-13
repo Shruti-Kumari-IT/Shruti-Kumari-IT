@@ -12,7 +12,7 @@
 
 ---
 
-- 🔭 **I’m currently working on:** AI-Based Attendance & Engagement Tracker
+- 🔭 **I’m currently working on:** Fix-Delivery 
 - 🌱 **I’m currently learning:** DSA, Full-Stack Web Development
 - 🎓 **Education:** B.Tech in Information Technology (2023 – 2027) · CGPA 8.39/10
 - 💬 **Ask me about:** Java, DSA, SQL, HTML/CSS/JavaScript
